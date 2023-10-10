@@ -1,1 +1,1 @@
-todo
+![Take Attendance](https://github.com/darkharasho/eww-bot/assets/144265798/611841ff-6e57-4c07-aacb-3892a26d7a09)
