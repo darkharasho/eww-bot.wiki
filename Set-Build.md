@@ -1,4 +1,4 @@
-![eww-bot-wiki-set-build](https://github.com/darkharasho/eww-bot/assets/144265798/104a74a5-4f08-4c3d-b6ca-2d4134dd1563)
+![eww-bot-banner-set-build](https://github.com/darkharasho/eww-bot/assets/144265798/e91bbc8a-e45e-4ee5-b78c-b565409ae881)
 
 ## Command
 ```
