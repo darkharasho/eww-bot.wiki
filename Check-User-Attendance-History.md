@@ -6,10 +6,11 @@
 ```
 
 ## Docs
+A command to check the attendance of a specific user. This feature also includes a breakdown of official raid days and off nights. It also breaks down each date to a day of the week to see overall trends of attendance.
 ### Arguments
 `member` - The discord user you would like to check the attendance of
 ### Required Config
---
+`Set Raid Days`
 ### Permissions
 `Admin`
 ### Example
