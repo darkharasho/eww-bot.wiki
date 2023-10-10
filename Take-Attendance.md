@@ -1,4 +1,4 @@
-![eww-bot-wiki-take-attendance](https://github.com/darkharasho/eww-bot/assets/144265798/dce183c5-dbe9-43ec-bc54-5ba44a3ce84d)
+![eww-bot-banner-take-attendance](https://github.com/darkharasho/eww-bot/assets/144265798/35f8910d-eeb7-4a7c-b2d4-b63a84938e57)
 
 ## Command
 ```
