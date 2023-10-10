@@ -1,6 +1,6 @@
 # [Home](https://github.com/darkharasho/eww-bot/wiki)
 
-Features
+## Features
 
 ### Attendance Tracking
 
