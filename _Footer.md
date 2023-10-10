@@ -1,1 +1,0 @@
-<img src="https://github.com/darkharasho/eww-bot/assets/144265798/a55797eb-5193-408f-8a38-3b38cba7fd0d" width="450">
