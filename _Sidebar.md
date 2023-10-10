@@ -2,7 +2,7 @@
 ### Features
 * [Attendance Tracking](https://github.com/darkharasho/eww-bot/wiki/Attendance-Tracking)
   * [Take Attendance](https://github.com/darkharasho/eww-bot#take-attendance)
-  * [Historical Attendance](https://github.com/darkharasho/eww-bot#historical-attendance)
+  * [Historical Attendance](https://github.com/darkharasho/eww-bot/wiki/Historical-Attendance)
   * [Check User Attendance History](https://github.com/darkharasho/eww-bot#check-user-attendance-history)
 * [Build Management](https://github.com/darkharasho/eww-bot#build-management)
   * [Set Build](https://github.com/darkharasho/eww-bot#set-build)
