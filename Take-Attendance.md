@@ -11,4 +11,4 @@
 ### Required Config
 `Guild Member Role` - The primary role given to all guild members. Attendance only counts for Guild members.
 ### Example
-<img src="https://github.com/darkharasho/eww-bot/assets/144265798/8e44c516-5458-44df-89b0-a57583120679" width="250">
+<img src="https://github.com/darkharasho/eww-bot/assets/144265798/8e44c516-5458-44df-89b0-a57583120679" width="300">
