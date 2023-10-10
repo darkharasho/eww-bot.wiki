@@ -1,19 +1,31 @@
 # [Home](https://github.com/darkharasho/eww-bot/wiki)
-## Features
+
+Features
+
 ### Attendance Tracking
+
 * [Take Attendance](https://github.com/darkharasho/eww-bot#take-attendance)
 * [Historical Attendance](https://github.com/darkharasho/eww-bot/wiki/Historical-Attendance)
 * [Check User Attendance History](https://github.com/darkharasho/eww-bot/wiki/Check-User-Attendance-History)
 * [Auto Attendance](https://github.com/darkharasho/eww-bot/wiki/Auto-Attendance)
+
+***
+
 ### Build Management
 * [Set Build](https://github.com/darkharasho/eww-bot#set-build)
 * [Build Import](https://github.com/darkharasho/eww-bot#build-import)
+
+***
+
 ### User Management
 * [Time In Role](https://github.com/darkharasho/eww-bot#time-in-role)
 * [Applications](https://github.com/darkharasho/eww-bot#applications)
 * [Check Member Stats]()
 * [Propose]()
 * [Toggle Soundboard]()
+
+***
+
 ### Guild Wars 2 - World vs World
 * [Set API Key]()
 * [Raid Notification](https://github.com/darkharasho/eww-bot#raid-notification)
@@ -24,6 +36,9 @@
 * [ArcDPS Update Notifications]()
 * [Guild Wars 2 Patch Notes]()
 * [Guild Wars 2 Relink Notifications]()
+
+***
+
 ### Setup
 * [Requirements](https://github.com/darkharasho/eww-bot#requirements)
 * [Settings](https://github.com/darkharasho/eww-bot#settings)
