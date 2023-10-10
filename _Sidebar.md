@@ -12,14 +12,14 @@ Features
 ***
 
 ### Build Management
-* [Set Build](https://github.com/darkharasho/eww-bot#set-build)
-* [Build Import](https://github.com/darkharasho/eww-bot#build-import)
+* [Set Build]()
+* [Build Import]()
 
 ***
 
 ### User Management
-* [Time In Role](https://github.com/darkharasho/eww-bot#time-in-role)
-* [Applications](https://github.com/darkharasho/eww-bot#applications)
+* [Time In Role]()
+* [Applications]()
 * [Check Member Stats]()
 * [Propose]()
 * [Toggle Soundboard]()
