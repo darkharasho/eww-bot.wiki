@@ -12,38 +12,35 @@ Features
 ***
 
 ### Build Management
-* [Set Build]()
-* [Build Import]()
+* [Set Build](https://github.com/darkharasho/eww-bot/wiki/Set-Build)
+* [Build Import](https://github.com/darkharasho/eww-bot/wiki/Build-Import)
 
 ***
 
 ### User Management
-* [Time In Role]()
-* [Applications]()
-* [Check Member Stats]()
-* [Propose]()
-* [Toggle Soundboard]()
+* [Time In Role](https://github.com/darkharasho/eww-bot/wiki/Time-In-Role)
+* [Applications](https://github.com/darkharasho/eww-bot/wiki/Applications)
+* [Check Member Stats](https://github.com/darkharasho/eww-bot/wiki/Check-Member-Stats)
+* [Propose](https://github.com/darkharasho/eww-bot/wiki/Propose)
+* [Toggle Soundboard](https://github.com/darkharasho/eww-bot/wiki/Toggle-Soundboard)
 
 ***
 
 ### Guild Wars 2 - World vs World
-* [Set API Key]()
-* [Raid Notification](https://github.com/darkharasho/eww-bot#raid-notification)
-* [Raid Reminder](https://github.com/darkharasho/eww-bot#raid-notification)
-* [Personal Stats](https://github.com/darkharasho/eww-bot#raid-notification)
-* [Leaderboard](https://github.com/darkharasho/eww-bot#raid-notification)
-* [Funderboard](https://github.com/darkharasho/eww-bot#raid-notification)
-* [ArcDPS Update Notifications]()
-* [Guild Wars 2 Patch Notes]()
-* [Guild Wars 2 Relink Notifications]()
+* [Set API Key](https://github.com/darkharasho/eww-bot/wiki/Set-API-Key)
+* [Raid Notification](https://github.com/darkharasho/eww-bot/wiki/Raid-Notification)
+* [Raid Reminder](https://github.com/darkharasho/eww-bot/wiki/Raid-Reminder)
+* [Personal Stats](https://github.com/darkharasho/eww-bot/wiki/Personal-Stats)
+* [Leaderboard](https://github.com/darkharasho/eww-bot/wiki/Leaderboard)
+* [Funderboard](https://github.com/darkharasho/eww-bot/wiki/Funderboard)
+* [ArcDPS Update Notifications](https://github.com/darkharasho/eww-bot/wiki/ArcDPS-Update-Notifications)
+* [Guild Wars 2 Patch Notes](https://github.com/darkharasho/eww-bot/wiki/Guild-Wars-2-Patch-Notes)
+* [Guild Wars 2 Relink Notifications](https://github.com/darkharasho/eww-bot/wiki/Guild-Wars-2-Relink-Notifications)
 
 ***
 
 ### Setup
-* [Requirements](https://github.com/darkharasho/eww-bot#requirements)
-* [Settings](https://github.com/darkharasho/eww-bot#settings)
-  * [Mandatory](https://github.com/darkharasho/eww-bot#mandatory)
-  * [Optional](https://github.com/darkharasho/eww-bot#optional)
-  * [Application Options](https://github.com/darkharasho/eww-bot#application-options)
-* [Discord Setup](https://github.com/darkharasho/eww-bot#discord-setup)
-* [Configuration]()
+* [Requirements](https://github.com/darkharasho/eww-bot/wiki/Requirements)
+* [Settings](https://github.com/darkharasho/eww-bot/wiki/Settings)
+* [Discord Setup](https://github.com/darkharasho/eww-bot/wiki/Discord-Setup)
+* [Configuration](https://github.com/darkharasho/eww-bot/wiki/Configuration)
