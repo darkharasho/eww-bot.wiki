@@ -6,10 +6,12 @@
 ```
 
 ## Docs
+Records all the users in a specific voice channel. It automatically detects whether or not the day is an official raid day or an off night. It also is idempotent so it will not double count members. Someone joins late? You can rerun the command to only capture the new users.
 ### Arguments
 `voice_channel` - Which voice channel to take attendance.
 ### Required Config
-`Guild Member Role` - The primary role given to all guild members. Attendance only counts for Guild members.
+* `Guild Member Role`
+* `Set Raid Days`
 ### Permissions
 `Admin`
 ### Example
