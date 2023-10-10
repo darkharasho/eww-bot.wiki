@@ -4,7 +4,7 @@ Features
 
 ### Attendance Tracking
 
-* [Take Attendance](https://github.com/darkharasho/eww-bot#take-attendance)
+* [Take Attendance](https://github.com/darkharasho/eww-bot/wiki/Take-Attendance)
 * [Historical Attendance](https://github.com/darkharasho/eww-bot/wiki/Historical-Attendance)
 * [Check User Attendance History](https://github.com/darkharasho/eww-bot/wiki/Check-User-Attendance-History)
 * [Auto Attendance](https://github.com/darkharasho/eww-bot/wiki/Auto-Attendance)
