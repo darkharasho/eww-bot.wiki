@@ -1,6 +1,6 @@
 # [Home](https://github.com/darkharasho/eww-bot/wiki)
 ### Features
-* [Attendance Tracking](https://github.com/darkharasho/eww-bot#attendance-tracking)
+* [Attendance Tracking](https://github.com/darkharasho/eww-bot/wiki/Attendance-Tracking)
   * [Take Attendance](https://github.com/darkharasho/eww-bot#take-attendance)
   * [Historical Attendance](https://github.com/darkharasho/eww-bot#historical-attendance)
   * [Check User Attendance History](https://github.com/darkharasho/eww-bot#check-user-attendance-history)
