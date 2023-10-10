@@ -15,4 +15,4 @@ Records all the users in a specific voice channel. It automatically detects whet
 ### Permissions
 `Admin`
 ### Example
-<img src="https://github.com/darkharasho/eww-bot/assets/144265798/8e44c516-5458-44df-89b0-a57583120679" width="300">
+<img src="https://github.com/darkharasho/eww-bot/assets/144265798/8e44c516-5458-44df-89b0-a57583120679" width="300"> <img src="https://github.com/darkharasho/eww-bot/assets/144265798/34d7a274-942f-4a60-a024-7a08d82c9294" width="300">
