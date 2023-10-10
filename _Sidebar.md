@@ -1,7 +1,5 @@
 # [Home](https://github.com/darkharasho/eww-bot/wiki)
 
-## Features
-
 ### Attendance Tracking
 
 * [Take Attendance](https://github.com/darkharasho/eww-bot/wiki/Take-Attendance)
